@@ -1,5 +1,4 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "are-we-a-team",
   "description": "Are We A Team?, the all-in-one app for couples, in Claude.",
   "owner": {

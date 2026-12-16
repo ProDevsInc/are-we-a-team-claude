@@ -1,6 +1,6 @@
 ---
 name: dates-ahead
-description: "The birthdays, anniversaries and other days a couple keeps on their Are We A Team? board that are coming up, how long until each, and reminders to get ready in time (a gift, a booking, a card that has to travel). Use when someone asks 'what dates are coming up', 'when is her/his birthday', 'don't let me forget our anniversary', or wants to prepare for a special day. Needs the Are We A Team? connector."
+description: "The birthdays, anniversaries and other days a couple keeps on their Are We A Team? board that are coming up, how long until each, and reminders to get ready in time (a gift, a booking, a card that has to travel). Use when someone asks 'what dates are coming up', 'when is her/his birthday', 'don't let me forget our anniversary', or wants to prepare for a special day."
 ---
 
 # Dates ahead

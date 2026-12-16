@@ -1,6 +1,6 @@
 ---
 name: weekly-check-in
-description: "A couple's weekly check-in on their Are We A Team? board: where the week stands, the mission, what got done and what slipped, the week ahead in both partners' time zones, goals and dates coming up, then a few questions to talk over. Use when someone asks for a weekly check-in, a weekly review, 'how did our week go', 'what's our week looking like', or a Sunday sit-down with their partner. Needs the Are We A Team? connector."
+description: "A couple's weekly check-in on their Are We A Team? board: where the week stands, the mission, what got done and what slipped, the week ahead in both partners' time zones, goals and dates coming up, then a few questions to talk over. Use when someone asks for a weekly check-in, a weekly review, 'how did our week go', 'what's our week looking like', or a Sunday sit-down with their partner."
 ---
 
 # Weekly check-in

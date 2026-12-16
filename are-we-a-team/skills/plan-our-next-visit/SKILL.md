@@ -1,6 +1,6 @@
 ---
 name: plan-our-next-visit
-description: "Plan a long-distance couple's next visit on their Are We A Team? board: when it is, how long until it, what still has to be done before it (visa, tickets, time off, packing), what to do together while there, and the countdown, all across both partners' time zones. Use when someone says 'plan our next visit', 'when do we see each other next', 'help us plan my trip to see her/him', or asks about preparing a trip together. Needs the Are We A Team? connector."
+description: "Plan a long-distance couple's next visit on their Are We A Team? board: when it is, how long until it, what still has to be done before it (visa, tickets, time off, packing), what to do together while there, and the countdown, all across both partners' time zones. Use when someone says 'plan our next visit', 'when do we see each other next', 'help us plan my trip to see her/him', or asks about preparing a trip together."
 ---
 
 # Plan our next visit

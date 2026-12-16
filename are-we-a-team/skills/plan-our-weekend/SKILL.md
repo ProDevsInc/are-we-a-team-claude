@@ -1,6 +1,6 @@
 ---
 name: plan-our-weekend
-description: "Plan a couple's coming weekend on their Are We A Team? board: see what is already on, find the hours that suit both partners (also across time zones for long-distance couples), suggest a few things to do, and put the plan on the board as reminders. Use when someone says 'plan our weekend', 'what should we do this weekend', 'date this weekend', or asks for weekend ideas for the two of them. Needs the Are We A Team? connector."
+description: "Plan a couple's coming weekend on their Are We A Team? board: see what is already on, find the hours that suit both partners (also across time zones for long-distance couples), suggest a few things to do, and put the plan on the board as reminders. Use when someone says 'plan our weekend', 'what should we do this weekend', 'date this weekend', or asks for weekend ideas for the two of them."
 ---
 
 # Plan our weekend

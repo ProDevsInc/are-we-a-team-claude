@@ -1,6 +1,6 @@
 ---
 name: assistants
-description: "Use a couple's writer assistants in Are We A Team? (poet, translator, gamesmaster, oracle, vizier, astrologer, soothsayer): pick the right one, say what it costs in crowns, and either run it from here or hand off to the app with the brief ready. Their pieces are written by Google's Gemini model on Are We A Team?'s server. Use for 'write a love note / toast / vows', 'reword this so she hears it', 'plan a date', 'help us decide', 'a reading for us', 'a prophecy', or 'ask the poet'. Needs the Are We A Team? connector."
+description: "Use a couple's writer assistants in Are We A Team? (poet, translator, gamesmaster, oracle, vizier, astrologer, soothsayer): pick the right one, say what it costs in crowns, and either run it from here or hand off to the app with the brief ready. Their pieces are written by Google's Gemini model on Are We A Team?'s server. Use for 'write a love note / toast / vows', 'reword this so she hears it', 'plan a date', 'help us decide', 'a reading for us', 'a prophecy', or 'ask the poet'."
 ---
 
 # The assistants

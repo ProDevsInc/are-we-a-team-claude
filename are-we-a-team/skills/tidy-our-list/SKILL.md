@@ -1,6 +1,6 @@
 ---
 name: tidy-our-list
-description: "Tidy a couple's shared reminders on their Are We A Team? board: find what is overdue, done but not ticked, duplicated, missing a day or an owner, and sort it with them in one pass, ticking off and re-adding with a new day what they agree to. Use for 'clean up our list', 'what's overdue', 'tidy our reminders', 'our to-do list is a mess', 'what are we behind on'. Needs the Are We A Team? connector."
+description: "Tidy a couple's shared reminders on their Are We A Team? board: find what is overdue, done but not ticked, duplicated, missing a day or an owner, and sort it with them in one pass, ticking off and re-adding with a new day what they agree to. Use for 'clean up our list', 'what's overdue', 'tidy our reminders', 'our to-do list is a mess', 'what are we behind on'."
 ---
 
 # Tidy our list

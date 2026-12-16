@@ -1,6 +1,6 @@
 ---
 name: this-weeks-mission
-description: "Help a couple with this week's mission on their Are We A Team? board: compare the two missions offered, help them choose, and once chosen turn each partner's half into a concrete plan with ideas fitted to where each of them lives, plus reminders so it gets done before the week ends. Use for 'what's our mission', 'which mission should we pick', 'help us do this week's mission', 'ideas for Surprise Delivery', or any mission by name. Needs the Are We A Team? connector."
+description: "Help a couple with this week's mission on their Are We A Team? board: compare the two missions offered, help them choose, and once chosen turn each partner's half into a concrete plan with ideas fitted to where each of them lives, plus reminders so it gets done before the week ends. Use for 'what's our mission', 'which mission should we pick', 'help us do this week's mission', 'ideas for Surprise Delivery', or any mission by name."
 ---
 
 # This week's mission

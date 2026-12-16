@@ -5,7 +5,7 @@ Your couple's shared board in Claude: the weekly mission, calendar, reminders, g
 ## What it adds
 
 - **Connector:** `https://areweateam.com/mcp`. The first time Claude uses it, you sign in with your Are We A Team? account and choose what Claude may read and add. Claude never sees your chat or photos.
-- **Skills** (Claude picks the right one from what you ask, or type `/are-we-a-team:<name>`):
+- **Skills** (Claude picks the right one from what you ask):
   - `today`: what's on today and tomorrow for each of you, what's overdue, and when you can both talk.
   - `weekly-check-in`: how your week went, what's ahead, and a few questions for the two of you.
   - `this-weeks-mission`: help choosing between the two missions, and ideas and reminders to get yours done.
@@ -23,7 +23,7 @@ Your couple's shared board in Claude: the weekly mission, calendar, reminders, g
 - "Let's do our weekly check-in."
 - "Which mission should we pick this week?"
 - "Plan our weekend." / "Plan my visit to Lisbon."
-- "We put $200 into the trip fund."
+- "We put 200 into the trip fund."
 - "Our list is a mess, help me tidy it."
 - "Help me write an anniversary card from our moments."
 - "Ask the Poet for a toast for Saturday."
@@ -33,14 +33,5 @@ Claude reads freely. Anything it adds or changes shows on both your boards at on
 ## Where your words go
 
 This plugin sends nothing anywhere itself: its skills only talk to the Are We A Team? connector. When you have a writer assistant make something, your brief goes from Are We A Team?'s server to **Google's Gemini model (Vertex AI, run by Google)**, which writes the piece. Nothing else the connector does uses another AI model. Privacy: https://areweateam.com/privacy
-
-## Install in Claude Code
-
-```
-/plugin marketplace add ProDevsInc/are-we-a-team-claude
-/plugin install are-we-a-team@are-we-a-team
-```
-
-Then ask, for example: "Let's do our weekly check-in."
 
 More: https://areweateam.com/connect

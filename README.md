@@ -4,15 +4,6 @@ The Claude plugin for [Are We A Team?](https://areweateam.com), the all-in-one a
 
 The plugin is in [`are-we-a-team/`](are-we-a-team/): ten skills and the Are We A Team? connector (`https://areweateam.com/mcp`). It runs no code of its own and sends nothing anywhere except to that connector, which you sign in to with your Are We A Team? account and choose what Claude may see and do. When you have a writer assistant make something, Are We A Team?'s server has Google's Gemini model (Vertex AI, run by Google) write it.
 
-## Install in Claude Code
-
-```
-/plugin marketplace add ProDevsInc/are-we-a-team-claude
-/plugin install are-we-a-team@are-we-a-team
-```
-
-Then run `/mcp` and sign in to Are We A Team?.
-
 - Privacy: https://areweateam.com/privacy
 - Support: https://areweateam.com/contact
 

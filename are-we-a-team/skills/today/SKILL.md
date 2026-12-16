@@ -1,6 +1,6 @@
 ---
 name: today
-description: "A quick daily brief from a couple's Are We A Team? board: what is on today and tomorrow for each partner on their own clock, anything overdue, the week's mission, the daily flame, and the best time to talk today when they live in different time zones. Use for 'what's on today', 'what do we have today/tomorrow', 'morning brief', 'what's Sam doing today', 'when can we call today'. Needs the Are We A Team? connector."
+description: "A quick daily brief from a couple's Are We A Team? board: what is on today and tomorrow for each partner on their own clock, anything overdue, the week's mission, the daily flame, and the best time to talk today when they live in different time zones. Use for 'what's on today', 'what do we have today/tomorrow', 'morning brief', 'what's Sam doing today', 'when can we call today'."
 ---
 
 # Today

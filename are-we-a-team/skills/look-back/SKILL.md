@@ -1,6 +1,6 @@
 ---
 name: look-back
-description: "Look back through a couple's Are We A Team? journal and board: find a moment ('when did we…', 'what was the name of…'), see what they did in a month or a season, or gather their story so far into a short recap for an anniversary, a card, a toast or a speech. Use for 'remember when', 'what did we write about Japan', 'our year so far', 'help me write an anniversary card from our moments', 'what did we do in October'. Needs the Are We A Team? connector."
+description: "Look back through a couple's Are We A Team? journal and board: find a moment ('when did we…', 'what was the name of…'), see what they did in a month or a season, or gather their story so far into a short recap for an anniversary, a card, a toast or a speech. Use for 'remember when', 'what did we write about Japan', 'our year so far', 'help me write an anniversary card from our moments', 'what did we do in October'."
 ---
 
 # Look back
