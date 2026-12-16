@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "are-we-a-team": {
+      "type": "http",
+      "url": "https://areweateam.com/mcp"
+    }
+  }
+}
