@@ -45,7 +45,7 @@ Once they agree, and only then:
 - `add_reminder` for each checklist item they accepted: short title in their words, a day, `who` as agreed (`me`, `partner` or `both`), and `zone` for whose clock a time is on,
 - `complete_reminder` for trip items they say are already done (ids from `list_reminders`).
 
-Say back what you added, with both clocks where they differ. Each add or change counts toward the couple's daily Pip allowance; reads never do.
+Say back what you added, with both clocks where they differ. Each add or change counts toward the couple's daily allowance; reads never do.
 
 ## Never
 

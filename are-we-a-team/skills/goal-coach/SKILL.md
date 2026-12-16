@@ -31,7 +31,7 @@ When they say they did something toward a goal:
 - `log_goal_progress` with the amount (money, units) or nothing for a habit check-in, and a short note in their words.
 - Say back the new standing and what is left.
 
-Only log what they say happened; never estimate. Each log uses the couple's daily Pip allowance; reading never does.
+Only log what they say happened; never estimate. Each log uses the couple's daily allowance; reading never does.
 
 ## 4. The next step
 

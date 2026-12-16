@@ -31,7 +31,7 @@ If nothing is on, say so in one line and suggest one small thing for the two of 
 
 ## 3. Offer
 
-One line at the end: offer to tick off what they say is done (`complete_reminder`, ids from `list_reminders`) or to add something for today or tomorrow (`add_reminder`). Write only on a yes; adds and ticks use the couple's daily Pip allowance, reads never do.
+One line at the end: offer to tick off what they say is done (`complete_reminder`, ids from `list_reminders`) or to add something for today or tomorrow (`add_reminder`). Write only on a yes; adds and ticks use the couple's daily allowance, reads never do.
 
 ## Never
 

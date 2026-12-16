@@ -30,7 +30,7 @@ Never write the partner's half for them as if it were done, and never mark the m
 
 ## 4. Write, on a yes
 
-`add_reminder` with a short title ("Surprise delivery for Sam"), the day, a time on the right clock (`zone`), `who` as agreed. Remember the partner sees reminders on the shared board: for a surprise, offer a discreet title. Adds use the couple's daily Pip allowance; reads never do.
+`add_reminder` with a short title ("Surprise delivery for Sam"), the day, a time on the right clock (`zone`), `who` as agreed. Remember the partner sees reminders on the shared board: for a surprise, offer a discreet title. Adds use the couple's daily allowance; reads never do.
 
 ## Never
 

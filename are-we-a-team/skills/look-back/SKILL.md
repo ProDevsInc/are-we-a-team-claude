@@ -26,7 +26,7 @@ Quote only what the journal returned. Snippets are partial: when one is cut off,
 
 ## 3. Keep a new memory
 
-If looking back brings up a date worth keeping (the day they met, a first trip), offer `add_date`, yearly or once, on a yes. It uses the couple's daily Pip allowance; reading never does.
+If looking back brings up a date worth keeping (the day they met, a first trip), offer `add_date`, yearly or once, on a yes. It uses the couple's daily allowance; reading never does.
 
 ## Never
 

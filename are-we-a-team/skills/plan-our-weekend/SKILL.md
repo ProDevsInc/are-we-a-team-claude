@@ -37,7 +37,7 @@ Offer the plan as reminders, one per item, and add them only once they say yes:
 - `add_reminder` with a short title in their words, the day, a time if there is one, a place if they named one, `who: "both"` unless it is for one of them, and `zone` matching whose clock the time was said on.
 - Say back each one with both clocks when they differ.
 
-Each add counts toward the couple's daily Pip allowance; reading never does. If the allowance runs out, say so and give them the plan in words.
+Each add counts toward the couple's daily allowance; reading never does. If the allowance runs out, say so and give them the plan in words.
 
 ## Never
 

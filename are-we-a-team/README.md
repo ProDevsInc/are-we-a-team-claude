@@ -28,7 +28,7 @@ Your couple's shared board in Claude: the weekly mission, calendar, reminders, g
 - "Help me write an anniversary card from our moments."
 - "Ask the Poet for a toast for Saturday."
 
-Claude reads freely. Anything it adds or changes shows on both your boards at once and uses your couple's daily Pip allowance, and it only does so once you say yes. Running a writer costs crowns instead, at a price Claude tells you first; it needs the "Have your assistants write for you" line, which is unticked unless you tick it when connecting.
+Claude reads freely. Anything it adds or changes shows on both your boards at once and uses your couple's daily allowance, and it only does so once you say yes. Running a writer costs crowns instead, at a price Claude tells you first; it needs the "Have your assistants write for you" line, which is unticked unless you tick it when connecting.
 
 ## Where your words go
 

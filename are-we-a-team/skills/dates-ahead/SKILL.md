@@ -36,7 +36,7 @@ Once they agree, and only then:
 - `add_reminder` for each one, with a short title ("Leo's birthday in a week"), the day, and `who: "me"` unless they say otherwise. Reminders show on both partners' boards: for a surprise for the partner, say so and offer a discreet title ("Order the thing").
 - `add_date` for a new date they mention that is not kept yet: yearly for birthdays and anniversaries, `once: true` for one-off days.
 
-Say back what you added. Each add counts toward the couple's daily Pip allowance; reads never do.
+Say back what you added. Each add counts toward the couple's daily allowance; reads never do.
 
 ## Never
 

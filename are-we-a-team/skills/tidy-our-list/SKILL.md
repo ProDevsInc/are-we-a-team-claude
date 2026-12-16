@@ -33,7 +33,7 @@ For each overdue or duplicate item, offer one of:
 - **No longer needed:** tick it off, or tell them to delete it in the app if they would rather it leave no trace.
 - **Leave it.**
 
-Ask in one message as a numbered list they can answer quickly ("1 done, 2 Friday, 3 leave"). Never change anything before they answer. Ticks and adds use the couple's daily Pip allowance: for a long list, do the ones they care about most first and say when the allowance runs out.
+Ask in one message as a numbered list they can answer quickly ("1 done, 2 Friday, 3 leave"). Never change anything before they answer. Ticks and adds use the couple's daily allowance: for a long list, do the ones they care about most first and say when the allowance runs out.
 
 ## 4. Say back
 
