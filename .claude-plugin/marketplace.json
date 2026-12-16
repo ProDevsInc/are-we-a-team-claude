@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "are-we-a-team",
-      "description": "Your shared board in Claude: today at a glance, a weekly check-in, this week's mission, plans for the weekend and your next visit, goals, a tidy to-do list, the dates ahead, a look back at your moments, and your assistants (notes, plans, readings), across both your time zones.",
+      "description": "Your shared board in Claude: today at a glance, a weekly check-in, this week's mission, plans for the weekend and your next visit, goals, a tidy to-do list, the dates ahead, a look back at your moments, and your writer assistants (notes, plans, readings, written by Google Gemini), across both your time zones.",
       "category": "productivity",
       "source": "./are-we-a-team",
       "homepage": "https://areweateam.com/connect"

@@ -15,7 +15,7 @@ Your couple's shared board in Claude: the weekly mission, calendar, reminders, g
   - `tidy-our-list`: overdue, duplicate and dateless reminders sorted in one pass.
   - `dates-ahead`: birthdays and anniversaries coming up, with reminders to get ready in time.
   - `look-back`: find a moment in your journal, or turn your moments into a card, a toast or a recap.
-  - `assistants`: your assistants (poet, oracle, vizier, florist and the rest): hand off to the app with the brief ready, or have a writer make it here for crowns, always at a price you agree to first.
+  - `assistants`: your writer assistants (poet, oracle, vizier and the rest): hand off to the app with the brief ready, or have a writer make it here for crowns, always at a price you agree to first.
 
 ## Try saying
 
@@ -26,9 +26,13 @@ Your couple's shared board in Claude: the weekly mission, calendar, reminders, g
 - "We put $200 into the trip fund."
 - "Our list is a mess, help me tidy it."
 - "Help me write an anniversary card from our moments."
-- "Ask the Poet for a toast for Saturday." / "Send Sam some peonies."
+- "Ask the Poet for a toast for Saturday."
 
 Claude reads freely. Anything it adds or changes shows on both your boards at once and uses your couple's daily Pip allowance, and it only does so once you say yes. Running a writer costs crowns instead, at a price Claude tells you first; it needs the "Have your assistants write for you" line, which is unticked unless you tick it when connecting.
+
+## Where your words go
+
+This plugin sends nothing anywhere itself: its skills only talk to the Are We A Team? connector. When you have a writer assistant make something, your brief goes from Are We A Team?'s server to **Google's Gemini model (Vertex AI, run by Google)**, which writes the piece. Nothing else the connector does uses another AI model. Privacy: https://areweateam.com/privacy
 
 ## Install in Claude Code
 
